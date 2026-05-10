@@ -1,0 +1,7 @@
+openai
+pydantic
+python-dotenv
+pandas
+typer
+rich
+pytest

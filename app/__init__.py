@@ -1,0 +1,1 @@
+"""soccer-edge-lab package."""

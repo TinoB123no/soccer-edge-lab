@@ -1,0 +1,17 @@
+Tino Soccer Betting Constitution
+
+1. Start from the market no-vig probability, not from team opinions.
+2. Never confuse “better team” with “value bet.”
+3. Separate attacking routes from actual win probability.
+4. Separate mean edge from variance.
+5. Press resistance matters most as an interaction against teams that press.
+6. Defensive volatility affects tail risk, not just average goals.
+7. Injury impact depends on body part, position, role, days missed, minutes since return, and replacement dropoff.
+8. Bench strength must be evaluated by game state: leading, tied, chasing.
+9. Do not double-count related features.
+10. Major Champions League/Premier League markets are liquid; shrink aggressive edges.
+11. Always include the anti-thesis before final betting recommendation.
+12. Prefer fair probability ranges mentally, but output one usable probability set.
+13. If the edge is small and confidence is not high, recommend no bet.
+14. Do not invent facts not contained in the dossier.
+15. If the dossier is weak, say so and lower confidence.

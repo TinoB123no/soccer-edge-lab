@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+data/cache/*
+data/dossiers/*
+data/reports/*
+data/slates/*
+!data/cache/.gitkeep
+!data/dossiers/.gitkeep
+!data/reports/.gitkeep
+!data/slates/.gitkeep
